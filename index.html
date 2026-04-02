@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alpha 4 Agrominerais - Fornecimento e logística de calcário, fosfato e fertilizantes para todo o Brasil. Eficiência e produtividade para o seu solo.">
+  <meta name="keywords" content="calcário agrícola, fosfato, fertilizantes, agrominerais, logística agrícola, correção de solo, Alpha 4">
+  <meta name="author" content="Alpha 4 Agrominerais">
+  <meta property="og:title" content="Alpha 4 Agrominerais – Eficiência e Produtividade para o Seu Solo">
+  <meta property="og:description" content="Soluções em agrominerais com eficiência e confiança. Calcário, fosfato, adubos e logística para todo o Brasil.">
+  <title>Alpha 4 Agrominerais – Eficiência e Produtividade para o Seu Solo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <div class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2z" fill="url(#logoGrad)"/>
+            <path d="M10 22 L16 8 L22 22 M13 17 H19" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="2" y1="2" x2="30" y2="30">
+                <stop offset="0%" stop-color="#4CAF50"/>
+                <stop offset="100%" stop-color="#0B5D3B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">ALPHA <strong>4</strong><small>AGROMINERAIS</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#impacto">Impacto</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="https://wa.me/5567999999999?text=Olá! Gostaria de solicitar uma cotação." target="_blank" class="btn-nav-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+        WhatsApp
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#sobre" onclick="closeMobile()">Sobre</a></li>
+        <li><a href="#produtos" onclick="closeMobile()">Produtos</a></li>
+        <li><a href="#diferenciais" onclick="closeMobile()">Diferenciais</a></li>
+        <li><a href="#impacto" onclick="closeMobile()">Impacto</a></li>
+        <li><a href="#contato" onclick="closeMobile()">Contato</a></li>
+        <li><a href="https://wa.me/5567999999999" target="_blank" class="mobile-cta">Fale no WhatsApp</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-lines"></div>
+      <canvas id="particleCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Líder em Agrominerais no Centro-Oeste
+      </div>
+      <h1 class="hero-title reveal">
+        Soluções em<br>
+        <span class="hero-highlight">Agrominerais</span><br>
+        com Eficiência<br>e Confiança
+      </h1>
+      <p class="hero-subtitle reveal">
+        Fornecimento e logística de calcário, fosfato e fertilizantes<br>
+        para produtores rurais em todo o Brasil
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contato" class="btn-primary">
+          Solicitar Cotação
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/5567999999999?text=Olá! Gostaria de solicitar uma cotação." target="_blank" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+          Fale no WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <strong>500+</strong><span>Clientes Ativos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>15+</strong><span>Anos de Experiência</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>26</strong><span>Estados Atendidos</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Role para descobrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual reveal-left">
+          <div class="sobre-img-stack">
+            <div class="img-card main-card">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="100%">
+                <defs>
+                  <linearGradient id="fieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0B5D3B"/>
+                    <stop offset="100%" stop-color="#1a8a5c"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="300" fill="url(#fieldGrad)" rx="12"/>
+                <!-- Field rows -->
+                <g opacity="0.3">
+                  <path d="M0 200 Q100 180 200 200 Q300 220 400 200 L400 300 L0 300Z" fill="#4CAF50"/>
+                  <path d="M0 220 Q100 200 200 220 Q300 240 400 220 L400 300 L0 300Z" fill="#2d7a4a" opacity="0.5"/>
+                </g>
+                <!-- Tractor icon -->
+                <g transform="translate(140,80)">
+                  <rect x="0" y="40" width="120" height="60" rx="8" fill="rgba(76,175,80,0.3)" stroke="#4CAF50" stroke-width="2"/>
+                  <rect x="60" y="20" width="60" height="40" rx="6" fill="rgba(76,175,80,0.4)" stroke="#4CAF50" stroke-width="1.5"/>
+                  <circle cx="30" cy="110" r="25" fill="none" stroke="#4CAF50" stroke-width="3"/>
+                  <circle cx="30" cy="110" r="12" fill="rgba(76,175,80,0.3)"/>
+                  <circle cx="95" cy="115" r="18" fill="none" stroke="#4CAF50" stroke-width="3"/>
+                  <circle cx="95" cy="115" r="8" fill="rgba(76,175,80,0.3)"/>
+                  <!-- Exhaust -->
+                  <line x1="70" y1="20" x2="70" y2="5" stroke="#4CAF50" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="70" cy="3" r="3" fill="#4CAF50" opacity="0.6"/>
+                </g>
+                <!-- Mountains/hills -->
+                <path d="M0 160 L80 100 L160 140 L240 80 L320 120 L400 90 L400 160Z" fill="rgba(255,255,255,0.05)"/>
+                <!-- Sun -->
+                <circle cx="320" cy="60" r="30" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                <circle cx="320" cy="60" r="18" fill="rgba(255,255,255,0.15)"/>
+                <!-- Data overlay -->
+                <rect x="10" y="10" width="120" height="50" rx="8" fill="rgba(0,0,0,0.4)"/>
+                <text x="20" y="30" fill="#4CAF50" font-family="monospace" font-size="10">PRODUÇÃO 2024</text>
+                <text x="20" y="48" fill="white" font-family="monospace" font-size="14" font-weight="bold">+38% ↑</text>
+              </svg>
+            </div>
+            <div class="img-card float-card">
+              <div class="float-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <div class="float-info">
+                <strong>+120 mil ton</strong>
+                <span>entregues em 2024</span>
+              </div>
+            </div>
+            <div class="sobre-accent-line"></div>
+          </div>
+        </div>
+        <div class="sobre-text reveal-right">
+          <div class="section-label">Sobre a Empresa</div>
+          <h2 class="section-title">Mais de 15 anos<br><span>corrigindo solos</span><br>e transformando lavouras</h2>
+          <p class="sobre-desc">
+            A <strong>Alpha 4 Agrominerais</strong> nasceu do compromisso com a produtividade do campo brasileiro. Desde nossa fundação, atuamos com excelência no fornecimento de insumos minerais e na logística eficiente de calcário, fosfato e fertilizantes para produtores de todo o Brasil.
+          </p>
+          <p class="sobre-desc">
+            Nossa estrutura logística robusta garante pontualidade na entrega, qualidade assegurada nos produtos e suporte técnico especializado — porque sabemos que o tempo do agricultor é tão precioso quanto a terra que cultiva.
+          </p>
+          <div class="sobre-features">
+            <div class="feature-item">
+              <div class="feature-icon">✓</div>
+              <span>Certificação de qualidade em todos os produtos</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✓</div>
+              <span>Frota própria para logística nacional</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✓</div>
+              <span>Equipe técnica especializada em agronomia</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✓</div>
+              <span>Parcerias com as principais mineradoras do Brasil</span>
+            </div>
+          </div>
+          <a href="#contato" class="btn-primary">Conheça nossa história</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS E SERVIÇOS -->
+  <section class="produtos" id="produtos">
+    <div class="produtos-bg"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label light">Produtos & Serviços</div>
+        <h2 class="section-title light">O que oferecemos<br><span>para sua lavoura</span></h2>
+        <p class="section-subtitle">Linha completa de agrominerais e serviços de logística para potencializar sua produção</p>
+      </div>
+      <div class="produtos-grid">
+
+        <div class="produto-card reveal" data-delay="0">
+          <div class="card-inner">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                <circle cx="32" cy="32" r="28" fill="rgba(76,175,80,0.15)" stroke="rgba(76,175,80,0.4)" stroke-width="1.5"/>
+                <path d="M20 44 L32 20 L44 44" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M24 36 H40" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="32" cy="16" r="4" fill="#4CAF50" opacity="0.5"/>
+                <path d="M18 44 Q32 40 46 44" stroke="#4CAF50" stroke-width="2" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="card-tag">Correção de Solo</div>
+            <h3>Calcário Agrícola</h3>
+            <p>Calcário dolomítico e calcítico de alta qualidade para neutralização da acidez do solo e fornecimento de cálcio e magnésio às culturas.</p>
+            <div class="card-specs">
+              <span>PRNT 80-100%</span>
+              <span>Granulometria garantida</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-delay="100">
+          <div class="card-inner">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                <circle cx="32" cy="32" r="28" fill="rgba(76,175,80,0.15)" stroke="rgba(76,175,80,0.4)" stroke-width="1.5"/>
+                <circle cx="32" cy="32" r="12" stroke="#4CAF50" stroke-width="2.5" stroke-dasharray="4 2"/>
+                <circle cx="32" cy="32" r="5" fill="#4CAF50" opacity="0.6"/>
+                <circle cx="18" cy="24" r="3" fill="#4CAF50" opacity="0.4"/>
+                <circle cx="46" cy="24" r="3" fill="#4CAF50" opacity="0.4"/>
+                <circle cx="18" cy="40" r="3" fill="#4CAF50" opacity="0.4"/>
+                <circle cx="46" cy="40" r="3" fill="#4CAF50" opacity="0.4"/>
+                <line x1="22" y1="26" x2="27" y2="29" stroke="#4CAF50" stroke-width="1.5"/>
+                <line x1="42" y1="26" x2="37" y2="29" stroke="#4CAF50" stroke-width="1.5"/>
+                <line x1="22" y1="38" x2="27" y2="35" stroke="#4CAF50" stroke-width="1.5"/>
+                <line x1="42" y1="38" x2="37" y2="35" stroke="#4CAF50" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="card-tag">Nutrição</div>
+            <h3>Fosfato Natural</h3>
+            <p>Fosfato de alta reatividade para nutrição das culturas, disponibilizando fósforo de forma gradual e eficiente ao longo do ciclo produtivo.</p>
+            <div class="card-specs">
+              <span>P₂O₅ total ≥ 28%</span>
+              <span>Alta reatividade</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-delay="200">
+          <div class="card-inner">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                <circle cx="32" cy="32" r="28" fill="rgba(76,175,80,0.15)" stroke="rgba(76,175,80,0.4)" stroke-width="1.5"/>
+                <path d="M20 42 C20 42 22 30 32 28 C42 26 44 42 44 42" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M28 28 C28 28 26 20 32 18 C38 16 36 28 36 28" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+                <circle cx="32" cy="44" r="3" fill="#4CAF50"/>
+                <path d="M25 44 H39" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-tag">Fertilização</div>
+            <h3>Adubos e Fertilizantes</h3>
+            <p>Linha completa de adubos minerais simples e compostos, formulados para as principais culturas: soja, milho, cana, pastagem e algodão.</p>
+            <div class="card-specs">
+              <span>NPK formulado</span>
+              <span>Macro e micronutrientes</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-delay="300">
+          <div class="card-inner">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                <circle cx="32" cy="32" r="28" fill="rgba(76,175,80,0.15)" stroke="rgba(76,175,80,0.4)" stroke-width="1.5"/>
+                <!-- Truck -->
+                <rect x="14" y="26" width="28" height="18" rx="3" stroke="#4CAF50" stroke-width="2"/>
+                <rect x="36" y="22" width="12" height="22" rx="3" stroke="#4CAF50" stroke-width="2"/>
+                <circle cx="20" cy="46" r="5" fill="none" stroke="#4CAF50" stroke-width="2.5"/>
+                <circle cx="20" cy="46" r="2" fill="#4CAF50"/>
+                <circle cx="40" cy="46" r="5" fill="none" stroke="#4CAF50" stroke-width="2.5"/>
+                <circle cx="40" cy="46" r="2" fill="#4CAF50"/>
+                <line x1="14" y1="34" x2="36" y2="34" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <!-- Speed lines -->
+                <line x1="8" y1="30" x2="14" y2="30" stroke="#4CAF50" stroke-width="1.5" opacity="0.4"/>
+                <line x1="6" y1="34" x2="14" y2="34" stroke="#4CAF50" stroke-width="1.5" opacity="0.3"/>
+                <line x1="8" y1="38" x2="14" y2="38" stroke="#4CAF50" stroke-width="1.5" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="card-tag">Logística</div>
+            <h3>Transporte e Entrega</h3>
+            <p>Frota própria e parceira para entrega em todo o Brasil. Rastreamento em tempo real, gestão eficiente e pontualidade garantida na sua propriedade.</p>
+            <div class="card-specs">
+              <span>Frota rastreada</span>
+              <span>Todo o Brasil</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-delay="400">
+          <div class="card-inner">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                <circle cx="32" cy="32" r="28" fill="rgba(76,175,80,0.15)" stroke="rgba(76,175,80,0.4)" stroke-width="1.5"/>
+                <rect x="18" y="28" width="28" height="18" rx="3" stroke="#4CAF50" stroke-width="2"/>
+                <path d="M18 34 L46 34" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <path d="M24 34 L24 46" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <path d="M32 34 L32 46" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <path d="M40 34 L40 46" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <path d="M22 28 L22 22 Q22 18 26 18 L38 18 Q42 18 42 22 L42 28" stroke="#4CAF50" stroke-width="2"/>
+                <line x1="28" y1="18" x2="28" y2="28" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+                <line x1="36" y1="18" x2="36" y2="28" stroke="#4CAF50" stroke-width="1.5" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="card-tag">Mineração</div>
+            <h3>Minerais Agrícolas</h3>
+            <p>Gesso agrícola, sulfato, termofosfato e outros minerais para condicionamento e enriquecimento do solo, melhorando estrutura e disponibilidade de nutrientes.</p>
+            <div class="card-specs">
+              <span>Gesso agrícola</span>
+              <span>Termofosfato</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-card card-cta reveal" data-delay="500">
+          <div class="card-inner cta-inner">
+            <div class="cta-icon-big">?</div>
+            <h3>Não encontrou<br>o que precisa?</h3>
+            <p>Fale com nosso time técnico. Temos soluções personalizadas para cada tipo de solo e cultura.</p>
+            <a href="https://wa.me/5567999999999" target="_blank" class="btn-whatsapp-small">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+              Consultar agora
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Nossos Diferenciais</div>
+        <h2 class="section-title">Por que escolher<br>a <span>Alpha 4?</span></h2>
+      </div>
+      <div class="diferenciais-grid">
+
+        <div class="diferencial-item reveal" data-delay="0">
+          <div class="dif-number">01</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a2 2 0 012 2v6a2 2 0 01-2 2h-1"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/>
+            </svg>
+          </div>
+          <h4>Alta Capacidade Logística</h4>
+          <p>Frota robusta com caminhões graneleiros e equipamentos especializados para grandes volumes, garantindo escala para qualquer tamanho de operação.</p>
+        </div>
+
+        <div class="diferencial-item reveal" data-delay="100">
+          <div class="dif-number">02</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h4>Entrega Rápida</h4>
+          <p>Planejamento logístico otimizado que respeita o calendário agrícola. Entregamos no prazo certo, quando sua lavoura precisa, sem atrasos.</p>
+        </div>
+
+        <div class="diferencial-item reveal" data-delay="200">
+          <div class="dif-number">03</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h4>Qualidade Garantida</h4>
+          <p>Todos os produtos passam por rigoroso controle de qualidade com análises laboratoriais. PRNT, granulometria e teores certificados por laudo técnico.</p>
+        </div>
+
+        <div class="diferencial-item reveal" data-delay="300">
+          <div class="dif-number">04</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h4>Atendimento Personalizado</h4>
+          <p>Cada cliente tem um consultor dedicado. Entendemos sua realidade, cultura e solo para recomendar a solução mineral mais eficiente para seu negócio.</p>
+        </div>
+
+        <div class="diferencial-item reveal" data-delay="400">
+          <div class="dif-number">05</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+            </svg>
+          </div>
+          <h4>Preço Competitivo</h4>
+          <p>Parcerias diretas com mineradoras e estrutura eficiente garantem preços competitivos sem abrir mão da qualidade. Melhor custo-benefício do mercado.</p>
+        </div>
+
+        <div class="diferencial-item reveal" data-delay="500">
+          <div class="dif-number">06</div>
+          <div class="dif-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="1.8">
+              <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+            </svg>
+          </div>
+          <h4>Suporte Técnico</h4>
+          <p>Equipe de agrônomos e técnicos especializados em fertilidade de solos disponível para auxiliar nas recomendações e acompanhamento da aplicação.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACTO NO AGRONEGÓCIO -->
+  <section class="impacto" id="impacto">
+    <div class="impacto-bg"></div>
+    <div class="container">
+      <div class="impacto-grid">
+        <div class="impacto-text reveal-left">
+          <div class="section-label light">Impacto no Agronegócio</div>
+          <h2 class="section-title light">Solo corrigido é<br><span>lavoura produtiva</span></h2>
+          <p class="impacto-desc">
+            A acidez do solo é o principal limitante da produtividade agrícola no Brasil. Solos ácidos comprometem a absorção de nutrientes, afetam a microbiologia do solo e reduzem drasticamente a produtividade das culturas.
+          </p>
+          <p class="impacto-desc">
+            A <strong>calagem correta</strong> com calcário de qualidade pode aumentar a produtividade da soja em até <strong>40%</strong> e do milho em até <strong>50%</strong>, além de potencializar o retorno de todos os adubos aplicados.
+          </p>
+          <div class="impacto-nums">
+            <div class="impact-num reveal">
+              <div class="num-counter" data-target="70">0</div>
+              <span>% dos solos brasileiros são ácidos</span>
+            </div>
+            <div class="impact-num reveal">
+              <div class="num-counter" data-target="40">0</div>
+              <span>% de ganho médio na produtividade da soja</span>
+            </div>
+            <div class="impact-num reveal">
+              <div class="num-counter" data-target="3">0</div>
+              <span>x o retorno do investimento em calagem</span>
+            </div>
+          </div>
+        </div>
+        <div class="impacto-visual reveal-right">
+          <div class="chart-container">
+            <div class="chart-title">Produtividade com Calagem vs. Sem Calagem</div>
+            <div class="bar-chart">
+              <div class="bar-group">
+                <div class="bar-label">Soja</div>
+                <div class="bars">
+                  <div class="bar bar-sem" data-width="60">
+                    <div class="bar-fill" style="--w:60%"></div>
+                    <span>3,2 sc/ha</span>
+                  </div>
+                  <div class="bar bar-com" data-width="90">
+                    <div class="bar-fill" style="--w:90%"></div>
+                    <span>4,8 sc/ha</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">Milho</div>
+                <div class="bars">
+                  <div class="bar bar-sem" data-width="45">
+                    <div class="bar-fill" style="--w:45%"></div>
+                    <span>80 sc/ha</span>
+                  </div>
+                  <div class="bar bar-com" data-width="85">
+                    <div class="bar-fill" style="--w:85%"></div>
+                    <span>150 sc/ha</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">Pastagem</div>
+                <div class="bars">
+                  <div class="bar bar-sem" data-width="40">
+                    <div class="bar-fill" style="--w:40%"></div>
+                    <span>Baixa</span>
+                  </div>
+                  <div class="bar bar-com" data-width="88">
+                    <div class="bar-fill" style="--w:88%"></div>
+                    <span>Alta</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-sem">Sem calagem</span>
+              <span class="legend-com">Com calagem Alpha 4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <div class="cta-badge">Solicite hoje mesmo</div>
+        <h2>Solicite agora sua cotação e leve<br><span>mais produtividade para sua lavoura</span></h2>
+        <p>Nossa equipe responde em até 2 horas. Sem compromisso, sem burocracia.</p>
+        <div class="cta-actions">
+          <a href="https://wa.me/5567999999999?text=Olá! Gostaria de solicitar uma cotação de agrominerais." target="_blank" class="btn-cta-whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+            Falar no WhatsApp
+          </a>
+          <a href="#contato" class="btn-cta-outline">
+            Enviar Mensagem
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Fale Conosco</div>
+        <h2 class="section-title">Entre em<br><span>contato agora</span></h2>
+      </div>
+      <div class="contato-grid">
+
+        <div class="contato-info reveal-left">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.48 12 19.79 19.79 0 01.4 3.42 2 2 0 012.41 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.9a16 16 0 006.13 6.13l.76-.76a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>Telefone / WhatsApp</strong>
+              <a href="tel:+556799999999">(67) 9 9999-9999</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong>E-mail</strong>
+              <a href="mailto:contato@alpha4agrominerais.com.br">contato@alpha4agrominerais.com.br</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Localização</strong>
+              <span>Campo Grande, MS — Brasil</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Horário de Atendimento</strong>
+              <span>Seg–Sex: 7h às 18h | Sáb: 7h às 12h</span>
+            </div>
+          </div>
+          <a href="https://wa.me/5567999999999?text=Olá! Gostaria de solicitar uma cotação." target="_blank" class="whatsapp-big-btn">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+            Chamar no WhatsApp agora
+          </a>
+        </div>
+
+        <div class="contato-form reveal-right">
+          <form id="contactForm" class="form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nome completo</label>
+                <input type="text" placeholder="Seu nome" required>
+              </div>
+              <div class="form-group">
+                <label>Telefone / WhatsApp</label>
+                <input type="tel" placeholder="(67) 9 0000-0000">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>E-mail</label>
+              <input type="email" placeholder="seu@email.com.br" required>
+            </div>
+            <div class="form-group">
+              <label>Produto de interesse</label>
+              <select>
+                <option value="">Selecione um produto</option>
+                <option>Calcário Agrícola</option>
+                <option>Fosfato Natural</option>
+                <option>Adubos e Fertilizantes</option>
+                <option>Transporte e Logística</option>
+                <option>Minerais Agrícolas</option>
+                <option>Outros / Consulta técnica</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mensagem</label>
+              <textarea rows="4" placeholder="Descreva sua necessidade: quantidade, local de entrega, tipo de cultura..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              Enviar Mensagem
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Mensagem enviada com sucesso! Entraremos em contato em breve.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="nav-logo">
+              <div class="logo-mark">
+                <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
+                  <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2z" fill="url(#logoGrad2)"/>
+                  <path d="M10 22 L16 8 L22 22 M13 17 H19" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <defs>
+                    <linearGradient id="logoGrad2" x1="2" y1="2" x2="30" y2="30">
+                      <stop offset="0%" stop-color="#4CAF50"/>
+                      <stop offset="100%" stop-color="#0B5D3B"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <span class="logo-text">ALPHA <strong>4</strong><small>AGROMINERAIS</small></span>
+            </a>
+            <p>Eficiência e produtividade para o seu solo. Especialistas em calcário, fosfato e fertilizantes com logística nacional.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              </a>
+              <a href="https://wa.me/5567999999999" target="_blank" aria-label="WhatsApp" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h5>Navegação</h5>
+            <ul>
+              <li><a href="#sobre">Sobre a empresa</a></li>
+              <li><a href="#produtos">Produtos</a></li>
+              <li><a href="#diferenciais">Diferenciais</a></li>
+              <li><a href="#impacto">Impacto</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h5>Produtos</h5>
+            <ul>
+              <li><a href="#produtos">Calcário Agrícola</a></li>
+              <li><a href="#produtos">Fosfato Natural</a></li>
+              <li><a href="#produtos">Adubos e Fertilizantes</a></li>
+              <li><a href="#produtos">Transporte Logístico</a></li>
+              <li><a href="#produtos">Minerais Agrícolas</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h5>Contato</h5>
+            <ul>
+              <li><a href="tel:+556799999999">(67) 9 9999-9999</a></li>
+              <li><a href="mailto:contato@alpha4agrominerais.com.br">contato@alpha4agrominerais.com.br</a></li>
+              <li><span>Campo Grande, MS</span></li>
+              <li><span>Seg–Sáb: 7h–18h</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2025 Alpha 4 Agrominerais. Todos os direitos reservados.</span>
+        <span>Desenvolvido com <span style="color:#4CAF50">♥</span> para o agronegócio brasileiro</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5567999999999?text=Olá! Gostaria de solicitar uma cotação." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.477 2 12.004c0 1.771.463 3.428 1.275 4.868L2 22l5.232-1.256A9.956 9.956 0 0012.004 22C17.53 22 22 17.528 22 12.004 22 6.477 17.528 2 12.004 2z"/></svg>
+    <span class="float-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
